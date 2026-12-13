@@ -1,0 +1,856 @@
+<!DOCTYPE html>
+<html lang="en" class="dark scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abhay 2027 Vault | Class 10 MP Board Squad Hub</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter & JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace'],
+                    },
+                    colors: {
+                        vault: {
+                            950: '#05070e',
+                            900: '#0a0f1d',
+                            800: '#11182c',
+                            700: '#1c2642',
+                        }
+                    },
+                    animation: {
+                        'pulse-slow': 'pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                        'float': 'float 6s ease-in-out infinite',
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-10px)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-vault-950 text-slate-100 font-sans antialiased selection:bg-blue-500 selection:text-white overflow-x-hidden">
+
+    <!-- Ambient Background Glows -->
+    <div class="fixed inset-0 pointer-events-none z-0 overflow-hidden">
+        <div class="absolute -top-40 -left-40 w-96 h-96 bg-blue-600/20 rounded-full blur-[120px] animate-pulse-slow"></div>
+        <div class="absolute top-1/3 -right-40 w-[30rem] h-[30rem] bg-purple-600/20 rounded-full blur-[140px] animate-pulse-slow"></div>
+        <div class="absolute bottom-0 left-1/3 w-96 h-96 bg-indigo-600/15 rounded-full blur-[120px]"></div>
+    </div>
+
+    <!-- Navigation Bar -->
+    <nav class="sticky top-0 z-50 backdrop-blur-xl bg-vault-950/80 border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16 sm:h-20">
+                <!-- Brand Logo -->
+                <a href="#" class="flex items-center gap-3 group">
+                    <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-blue-500 via-indigo-500 to-purple-600 flex items-center justify-center shadow-lg shadow-blue-500/25 group-hover:scale-105 transition-transform">
+                        <i class="fa-solid fa-vault text-white text-lg"></i>
+                    </div>
+                    <div>
+                        <span class="font-extrabold text-lg sm:text-xl tracking-tight bg-gradient-to-r from-white via-blue-100 to-purple-200 bg-clip-text text-transparent">
+                            ABHAY 2027
+                        </span>
+                        <span class="block text-[10px] font-mono uppercase tracking-widest text-blue-400 -mt-1">
+                            Private Squad Vault
+                        </span>
+                    </div>
+                </a>
+
+                <!-- Desktop Links -->
+                <div class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-300">
+                    <a href="#countdown" class="hover:text-blue-400 transition-colors">Exam Timer</a>
+                    <a href="#squad" class="hover:text-blue-400 transition-colors">The 4 Squad</a>
+                    <a href="#vault" class="hover:text-blue-400 transition-colors">Subject Vault</a>
+                    <a href="#planner" class="hover:text-blue-400 transition-colors">Study Planner</a>
+                </div>
+
+                <!-- Telegram CTA -->
+                <div class="flex items-center gap-3">
+                    <a href="https://t.me/abhay2027vault" target="_blank" rel="noopener noreferrer"
+                       class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-500 hover:to-indigo-500 text-white text-xs sm:text-sm font-semibold shadow-lg shadow-blue-600/30 hover:shadow-blue-500/50 transition-all active:scale-95">
+                        <i class="fa-brands fa-telegram text-base"></i>
+                        <span>Open Vault</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content Container -->
+    <main class="relative z-10">
+
+        <!-- 1. HERO SECTION -->
+        <section id="countdown" class="pt-12 pb-16 sm:pt-20 sm:pb-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+            <div class="text-center max-w-4xl mx-auto">
+                <!-- Exclusive Pill Badge -->
+                <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/5 border border-white/10 backdrop-blur-md mb-6">
+                    <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
+                    <span class="text-xs sm:text-sm font-medium text-slate-300">
+                        Exclusive Archive • <span class="text-blue-400 font-semibold">Next Toppers Abhay 2027 Batch</span>
+                    </span>
+                </div>
+
+                <!-- Bold Title -->
+                <h1 class="text-4xl sm:text-6xl lg:text-7xl font-black tracking-tight mb-6 leading-[1.1]">
+                    <span class="bg-gradient-to-r from-white via-blue-100 to-slate-300 bg-clip-text text-transparent">
+                        Abhay 2027
+                    </span>
+                    <span class="bg-gradient-to-r from-blue-400 via-indigo-400 to-purple-500 bg-clip-text text-transparent">
+                        Vault
+                    </span>
+                </h1>
+
+                <!-- Subtitle -->
+                <p class="text-base sm:text-xl text-slate-400 max-w-2xl mx-auto mb-8 leading-relaxed">
+                    Exclusive Study Hub & Next Toppers Batch Archive for <span class="text-slate-200 font-semibold">Class 10 MP Board 2027</span>. Built strictly for <span class="text-blue-400 font-medium">Aditya, Vivek, Devraj Gupta & Pransu</span>.
+                </p>
+
+                <!-- Action Buttons -->
+                <div class="flex flex-col sm:flex-row items-center justify-center gap-4 mb-14">
+                    <a href="https://t.me/abhay2027vault" target="_blank" rel="noopener noreferrer"
+                       class="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-8 py-4 rounded-2xl bg-gradient-to-r from-blue-600 via-indigo-600 to-purple-600 hover:from-blue-500 hover:to-purple-500 text-white font-bold text-base sm:text-lg shadow-[0_0_40px_rgba(79,70,229,0.45)] hover:shadow-[0_0_55px_rgba(79,70,229,0.7)] transition-all duration-300 hover:-translate-y-0.5">
+                        <i class="fa-brands fa-telegram text-2xl"></i>
+                        <span>Join Telegram Vault</span>
+                        <i class="fa-solid fa-arrow-up-right-from-square text-xs opacity-80"></i>
+                    </a>
+                    
+                    <button onclick="copyInviteLink()"
+                            class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-4 rounded-2xl bg-white/5 hover:bg-white/10 border border-white/10 text-slate-200 font-semibold text-base transition-all">
+                        <i class="fa-regular fa-copy text-blue-400"></i>
+                        <span>Copy t.me/abhay2027vault</span>
+                    </button>
+                </div>
+
+                <!-- Live Countdown Timer Card -->
+                <div class="rounded-3xl bg-gradient-to-b from-white/[0.07] to-white/[0.02] border border-white/10 backdrop-blur-xl p-6 sm:p-8 shadow-2xl max-w-3xl mx-auto">
+                    <div class="flex flex-col sm:flex-row items-center justify-between gap-2 mb-6 border-b border-white/10 pb-4">
+                        <div class="flex items-center gap-2 text-blue-400 font-semibold text-sm sm:text-base">
+                            <i class="fa-solid fa-hourglass-half animate-pulse"></i>
+                            <span>MP Board Class 10 Final Exams Countdown</span>
+                        </div>
+                        <span class="text-xs font-mono px-3 py-1 rounded-full bg-purple-500/20 text-purple-300 border border-purple-500/30">
+                            Target: March 1, 2027
+                        </span>
+                    </div>
+
+                    <div class="grid grid-cols-4 gap-3 sm:gap-6">
+                        <div class="rounded-2xl bg-vault-900/90 border border-white/10 p-3 sm:p-5">
+                            <div id="cd-days" class="font-mono text-2xl sm:text-5xl font-extrabold text-white tracking-tight">00</div>
+                            <div class="text-[11px] sm:text-xs uppercase tracking-widest text-slate-400 mt-1">Days</div>
+                        </div>
+                        <div class="rounded-2xl bg-vault-900/90 border border-white/10 p-3 sm:p-5">
+                            <div id="cd-hours" class="font-mono text-2xl sm:text-5xl font-extrabold text-blue-400 tracking-tight">00</div>
+                            <div class="text-[11px] sm:text-xs uppercase tracking-widest text-slate-400 mt-1">Hours</div>
+                        </div>
+                        <div class="rounded-2xl bg-vault-900/90 border border-white/10 p-3 sm:p-5">
+                            <div id="cd-mins" class="font-mono text-2xl sm:text-5xl font-extrabold text-indigo-400 tracking-tight">00</div>
+                            <div class="text-[11px] sm:text-xs uppercase tracking-widest text-slate-400 mt-1">Minutes</div>
+                        </div>
+                        <div class="rounded-2xl bg-vault-900/90 border border-white/10 p-3 sm:p-5">
+                            <div id="cd-secs" class="font-mono text-2xl sm:text-5xl font-extrabold text-purple-400 tracking-tight">00</div>
+                            <div class="text-[11px] sm:text-xs uppercase tracking-widest text-slate-400 mt-1">Seconds</div>
+                        </div>
+                    </div>
+
+                    <p id="exam-motivation" class="text-xs sm:text-sm text-slate-400 mt-5 font-medium">
+                        Every lecture, DPP, and revision session counts towards 95%+ in MP Board 2027!
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. THE SQUAD / CORE MEMBERS SECTION -->
+        <section id="squad" class="py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-4">
+                <div>
+                    <div class="inline-flex items-center gap-2 text-purple-400 font-mono text-xs uppercase tracking-widest mb-2">
+                        <i class="fa-solid fa-shield-halved"></i>
+                        <span>Authorized Access Only (4/4 Members)</span>
+                    </div>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-white">The Abhay 2027 Squad</h2>
+                </div>
+                <p class="text-sm text-slate-400 max-w-md">
+                    Private study circle of 15-year-old Class 10th MP Board warriors grinding together in Next Toppers.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Member 1: Aditya -->
+                <div class="group relative rounded-3xl bg-white/[0.04] hover:bg-white/[0.07] border border-white/10 hover:border-blue-500/50 p-6 transition-all duration-300 hover:-translate-y-1.5 shadow-xl">
+                    <div class="flex items-start justify-between mb-5">
+                        <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-blue-500 to-cyan-400 flex items-center justify-center text-white font-black text-xl shadow-lg shadow-blue-500/30">
+                            AD
+                        </div>
+                        <span class="px-2.5 py-1 rounded-lg bg-blue-500/15 text-blue-300 border border-blue-500/30 text-[11px] font-semibold">
+                            Vault Admin
+                        </span>
+                    </div>
+                    <h3 class="text-xl font-bold text-white group-hover:text-blue-300 transition-colors">Aditya</h3>
+                    <p class="text-xs text-slate-400 mt-1 mb-4">Founder • Lecture & Notes Curator</p>
+                    <div class="flex flex-wrap gap-1.5 pt-4 border-t border-white/10">
+                        <span class="px-2.5 py-1 rounded-md bg-white/5 text-slate-300 text-[11px] font-medium">Class 10 • Age 15</span>
+                        <span class="px-2.5 py-1 rounded-md bg-indigo-500/15 text-indigo-300 text-[11px] font-medium">MP Board 2027</span>
+                        <span class="px-2.5 py-1 rounded-md bg-purple-500/15 text-purple-300 text-[11px] font-medium">Abhay Batch</span>
+                    </div>
+                </div>
+
+                <!-- Member 2: Vivek -->
+                <div class="group relative rounded-3xl bg-white/[0.04] hover:bg-white/[0.07] border border-white/10 hover:border-purple-500/50 p-6 transition-all duration-300 hover:-translate-y-1.5 shadow-xl">
+                    <div class="flex items-start justify-between mb-5">
+                        <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-purple-500 to-pink-500 flex items-center justify-center text-white font-black text-xl shadow-lg shadow-purple-500/30">
+                            VK
+                        </div>
+                        <span class="px-2.5 py-1 rounded-lg bg-purple-500/15 text-purple-300 border border-purple-500/30 text-[11px] font-semibold">
+                            Core Member
+                        </span>
+                    </div>
+                    <h3 class="text-xl font-bold text-white group-hover:text-purple-300 transition-colors">Vivek</h3>
+                    <p class="text-xs text-slate-400 mt-1 mb-4">DPP Solver & Concept Strategist</p>
+                    <div class="flex flex-wrap gap-1.5 pt-4 border-t border-white/10">
+                        <span class="px-2.5 py-1 rounded-md bg-white/5 text-slate-300 text-[11px] font-medium">Class 10 • Age 15</span>
+                        <span class="px-2.5 py-1 rounded-md bg-indigo-500/15 text-indigo-300 text-[11px] font-medium">MP Board 2027</span>
+                        <span class="px-2.5 py-1 rounded-md bg-purple-500/15 text-purple-300 text-[11px] font-medium">Abhay Batch</span>
+                    </div>
+                </div>
+
+                <!-- Member 3: Devraj Gupta -->
+                <div class="group relative rounded-3xl bg-white/[0.04] hover:bg-white/[0.07] border border-white/10 hover:border-indigo-500/50 p-6 transition-all duration-300 hover:-translate-y-1.5 shadow-xl">
+                    <div class="flex items-start justify-between mb-5">
+                        <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-indigo-500 to-blue-600 flex items-center justify-center text-white font-black text-xl shadow-lg shadow-indigo-500/30">
+                            DG
+                        </div>
+                        <span class="px-2.5 py-1 rounded-lg bg-indigo-500/15 text-indigo-300 border border-indigo-500/30 text-[11px] font-semibold">
+                            Core Member
+                        </span>
+                    </div>
+                    <h3 class="text-xl font-bold text-white group-hover:text-indigo-300 transition-colors">Devraj Gupta</h3>
+                    <p class="text-xs text-slate-400 mt-1 mb-4">Formula & PYQ Archive Lead</p>
+                    <div class="flex flex-wrap gap-1.5 pt-4 border-t border-white/10">
+                        <span class="px-2.5 py-1 rounded-md bg-white/5 text-slate-300 text-[11px] font-medium">Class 10 • Age 15</span>
+                        <span class="px-2.5 py-1 rounded-md bg-indigo-500/15 text-indigo-300 text-[11px] font-medium">MP Board 2027</span>
+                        <span class="px-2.5 py-1 rounded-md bg-purple-500/15 text-purple-300 text-[11px] font-medium">Abhay Batch</span>
+                    </div>
+                </div>
+
+                <!-- Member 4: Pransu -->
+                <div class="group relative rounded-3xl bg-white/[0.04] hover:bg-white/[0.07] border border-white/10 hover:border-emerald-500/50 p-6 transition-all duration-300 hover:-translate-y-1.5 shadow-xl">
+                    <div class="flex items-start justify-between mb-5">
+                        <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-emerald-500 to-teal-500 flex items-center justify-center text-white font-black text-xl shadow-lg shadow-emerald-500/30">
+                            PR
+                        </div>
+                        <span class="px-2.5 py-1 rounded-lg bg-emerald-500/15 text-emerald-300 border border-emerald-500/30 text-[11px] font-semibold">
+                            Core Member
+                        </span>
+                    </div>
+                    <h3 class="text-xl font-bold text-white group-hover:text-emerald-300 transition-colors">Pransu</h3>
+                    <p class="text-xs text-slate-400 mt-1 mb-4">Test Series & Revision Tracker</p>
+                    <div class="flex flex-wrap gap-1.5 pt-4 border-t border-white/10">
+                        <span class="px-2.5 py-1 rounded-md bg-white/5 text-slate-300 text-[11px] font-medium">Class 10 • Age 15</span>
+                        <span class="px-2.5 py-1 rounded-md bg-indigo-500/15 text-indigo-300 text-[11px] font-medium">MP Board 2027</span>
+                        <span class="px-2.5 py-1 rounded-md bg-purple-500/15 text-purple-300 text-[11px] font-medium">Abhay Batch</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. ABHAY 2027 BATCH & SUBJECT VAULT -->
+        <section id="vault" class="py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+            <div class="rounded-3xl bg-white/[0.03] border border-white/10 p-6 sm:p-10 backdrop-blur-xl">
+                <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-6 mb-8">
+                    <div>
+                        <div class="inline-flex items-center gap-2 text-blue-400 font-mono text-xs uppercase tracking-widest mb-2">
+                            <i class="fa-solid fa-folder-open"></i>
+                            <span>Next Toppers Abhay 2027 Resources</span>
+                        </div>
+                        <h2 class="text-2xl sm:text-4xl font-extrabold text-white">Subject Vault & Syllabus Tracker</h2>
+                    </div>
+
+                    <!-- Overall Syllabus Progress -->
+                    <div class="bg-vault-900/90 border border-white/10 rounded-2xl p-4 min-w-[240px]">
+                        <div class="flex items-center justify-between text-xs font-semibold mb-2">
+                            <span class="text-slate-400">Overall Vault Completion</span>
+                            <span id="overall-progress-text" class="text-blue-400 font-mono">0%</span>
+                        </div>
+                        <div class="w-full h-2.5 bg-white/10 rounded-full overflow-hidden">
+                            <div id="overall-progress-bar" class="h-full bg-gradient-to-r from-blue-500 via-indigo-500 to-purple-500 transition-all duration-500" style="width: 0%"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Interactive Subject Tabs -->
+                <div id="subject-tabs" class="flex flex-wrap gap-2 sm:gap-3 mb-8">
+                    <!-- Rendered dynamically via JS -->
+                </div>
+
+                <!-- Subject Content Card -->
+                <div id="subject-panel" class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+                    <!-- Left 2 Cols: Checklist -->
+                    <div class="lg:col-span-2 rounded-2xl bg-vault-900/80 border border-white/10 p-6">
+                        <div class="flex items-center justify-between mb-4">
+                            <h3 id="active-subject-title" class="text-xl font-bold text-white flex items-center gap-2.5">
+                                <!-- Filled by JS -->
+                            </h3>
+                            <span id="active-subject-badge" class="text-xs font-mono px-3 py-1 rounded-full bg-blue-500/20 text-blue-300">
+                                0/0 Done
+                            </span>
+                        </div>
+                        <p id="active-subject-desc" class="text-sm text-slate-400 mb-6"></p>
+
+                        <div id="chapter-checklist" class="space-y-3">
+                            <!-- Chapters injected via JS -->
+                        </div>
+                    </div>
+
+                    <!-- Right Col: Telegram Direct Vault Access -->
+                    <div class="rounded-2xl bg-gradient-to-b from-blue-600/15 via-indigo-600/10 to-purple-600/15 border border-blue-500/30 p-6 flex flex-col justify-between">
+                        <div>
+                            <div class="w-12 h-12 rounded-xl bg-blue-500/20 border border-blue-400/30 flex items-center justify-center text-blue-400 text-xl mb-4">
+                                <i class="fa-brands fa-telegram"></i>
+                            </div>
+                            <h4 class="text-lg font-bold text-white mb-2">Telegram Vault Materials</h4>
+                            <p class="text-xs sm:text-sm text-slate-300 leading-relaxed mb-6">
+                                Access uploaded Abhay 2027 lectures, handwritten toppers notes, MP Board PYQs, and weekly DPPs directly inside our private Telegram channel.
+                            </p>
+
+                            <div class="space-y-2.5 mb-6" id="vault-materials-list">
+                                <!-- Material tags injected via JS -->
+                            </div>
+                        </div>
+
+                        <a href="https://t.me/abhay2027vault" target="_blank" rel="noopener noreferrer"
+                           class="w-full inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-semibold text-sm shadow-lg shadow-blue-600/30 transition-all">
+                            <i class="fa-solid fa-lock-open"></i>
+                            <span>Open in @abhay2027vault</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. INTERACTIVE STUDY PLANNER / SQUAD TASK & GOAL TRACKER -->
+        <section id="planner" class="py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+                
+                <!-- Daily Squad Goals & Streak (7 cols) -->
+                <div class="lg:col-span-7 rounded-3xl bg-white/[0.04] border border-white/10 p-6 sm:p-8 backdrop-blur-xl">
+                    <div class="flex flex-wrap items-center justify-between gap-4 mb-6">
+                        <div>
+                            <span class="text-xs font-mono uppercase tracking-widest text-emerald-400">Daily Grind Tracker</span>
+                            <h2 class="text-2xl sm:text-3xl font-extrabold text-white mt-1">Squad Daily Targets</h2>
+                        </div>
+
+                        <!-- Streak Counter Widget -->
+                        <div class="flex items-center gap-3 px-4 py-2.5 rounded-2xl bg-gradient-to-r from-orange-500/20 to-amber-500/20 border border-orange-500/30">
+                            <i class="fa-solid fa-fire text-orange-400 text-xl animate-bounce"></i>
+                            <div>
+                                <div class="text-xs text-orange-200/80 font-medium">Squad Streak</div>
+                                <div class="font-mono font-bold text-white text-sm"><span id="streak-count">14</span> Days Active</div>
+                            </div>
+                            <button onclick="incrementStreak()" title="Log Today's Study Session"
+                                    class="ml-1 px-2.5 py-1 rounded-lg bg-orange-500 hover:bg-orange-400 text-white text-xs font-bold transition-colors">
+                                +1 Day
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Add New Goal Form -->
+                    <form onsubmit="addGoal(event)" class="flex flex-col sm:flex-row gap-3 mb-6">
+                        <input type="text" id="new-goal-input" required
+                               placeholder="Add target (e.g., Complete Trigonometry Ex 8.4 DPP)..."
+                               class="flex-1 px-4 py-3 rounded-xl bg-vault-900 border border-white/10 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-blue-500">
+                        <select id="goal-member-select"
+                                class="px-4 py-3 rounded-xl bg-vault-900 border border-white/10 text-sm text-slate-200 focus:outline-none focus:border-blue-500">
+                            <option value="All Squad">All Squad</option>
+                            <option value="Aditya">Aditya</option>
+                            <option value="Vivek">Vivek</option>
+                            <option value="Devraj Gupta">Devraj Gupta</option>
+                            <option value="Pransu">Pransu</option>
+                        </select>
+                        <button type="submit"
+                                class="px-6 py-3 rounded-xl bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-500 hover:to-indigo-500 text-white font-semibold text-sm transition-all shrink-0">
+                            <i class="fa-solid fa-plus mr-1.5"></i>Add Goal
+                        </button>
+                    </form>
+
+                    <!-- Goals List -->
+                    <div id="goals-list" class="space-y-3 max-h-[380px] overflow-y-auto pr-1">
+                        <!-- Goals injected via JS -->
+                    </div>
+                </div>
+
+                <!-- Quick Squad Reminders & Sticky Board (5 cols) -->
+                <div class="lg:col-span-5 rounded-3xl bg-white/[0.04] border border-white/10 p-6 sm:p-8 backdrop-blur-xl flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-6">
+                            <div>
+                                <span class="text-xs font-mono uppercase tracking-widest text-purple-400">Local Scratchpad</span>
+                                <h2 class="text-2xl font-extrabold text-white mt-1">Squad Reminders</h2>
+                            </div>
+                            <i class="fa-solid fa-note-sticky text-purple-400 text-2xl"></i>
+                        </div>
+
+                        <form onsubmit="addReminder(event)" class="flex gap-2 mb-5">
+                            <input type="text" id="new-reminder-input" required
+                                   placeholder="Quick note, formula, or exam reminder..."
+                                   class="flex-1 px-4 py-2.5 rounded-xl bg-vault-900 border border-white/10 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-purple-500">
+                            <button type="submit"
+                                    class="px-4 py-2.5 rounded-xl bg-purple-600 hover:bg-purple-500 text-white font-semibold text-sm transition-colors">
+                                Pin
+                            </button>
+                        </form>
+
+                        <div id="reminders-list" class="space-y-3 max-h-[320px] overflow-y-auto pr-1">
+                            <!-- Reminders injected via JS -->
+                        </div>
+                    </div>
+
+                    <div class="mt-6 pt-4 border-t border-white/10 flex items-center justify-between text-xs text-slate-400">
+                        <span>Saved automatically in browser</span>
+                        <button onclick="resetDemoData()" class="text-slate-400 hover:text-rose-400 underline transition-colors">
+                            Reset Defaults
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="relative z-10 border-t border-white/10 bg-vault-950/90 py-10 px-4 sm:px-6 lg:px-8 mt-12">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
+            <div>
+                <div class="font-bold text-white text-base">Abhay 2027 Vault • MP Board Class 10</div>
+                <p class="text-xs text-slate-400 mt-1">
+                    Exclusively created for Aditya, Vivek, Devraj Gupta & Pransu (Age 15 • Next Toppers Abhay Batch).
+                </p>
+            </div>
+            <a href="https://t.me/abhay2027vault" target="_blank" rel="noopener noreferrer"
+               class="inline-flex items-center gap-2 text-xs font-mono text-blue-400 hover:text-blue-300 bg-blue-500/10 px-4 py-2 rounded-full border border-blue-500/20">
+                <i class="fa-brands fa-telegram"></i>
+                <span>https://t.me/abhay2027vault</span>
+            </a>
+        </div>
+    </footer>
+
+    <!-- Custom Toast Notification Box (Replaces alert()) -->
+    <div id="toast-box" class="fixed bottom-5 right-5 z-50 transform translate-y-24 opacity-0 transition-all duration-300 pointer-events-none">
+        <div class="flex items-center gap-3 px-5 py-3.5 rounded-2xl bg-vault-800 border border-blue-500/40 text-white shadow-2xl">
+            <i class="fa-solid fa-circle-check text-emerald-400"></i>
+            <span id="toast-message" class="text-sm font-medium">Action completed!</span>
+        </div>
+    </div>
+
+    <!-- Interactive Application Logic -->
+    <script>
+        // ==========================================
+        // 1. TOAST NOTIFICATION HELPER
+        // ==========================================
+        function showToast(msg) {
+            const toast = document.getElementById('toast-box');
+            const text = document.getElementById('toast-message');
+            text.textContent = msg;
+            toast.classList.remove('translate-y-24', 'opacity-0');
+            setTimeout(() => {
+                toast.classList.add('translate-y-24', 'opacity-0');
+            }, 3000);
+        }
+
+        function copyInviteLink() {
+            const tempInput = document.createElement('input');
+            tempInput.value = 'https://t.me/abhay2027vault';
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            document.execCommand('copy');
+            document.body.removeChild(tempInput);
+            showToast('Copied https://t.me/abhay2027vault to clipboard!');
+        }
+
+        // ==========================================
+        // 2. LIVE COUNTDOWN TO MP BOARD EXAMS (MAR 1, 2027)
+        // ==========================================
+        function updateCountdown() {
+            const examDate = new Date('March 1, 2027 09:00:00').getTime();
+            const now = new Date().getTime();
+            const diff = examDate - now;
+
+            if (diff <= 0) {
+                document.getElementById('cd-days').textContent = '00';
+                document.getElementById('cd-hours').textContent = '00';
+                document.getElementById('cd-mins').textContent = '00';
+                document.getElementById('cd-secs').textContent = '00';
+                document.getElementById('exam-motivation').textContent = 'MP Board Class 10 Exams are here! Best of luck Aditya, Vivek, Devraj & Pransu!';
+                return;
+            }
+
+            const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const mins = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+            const secs = Math.floor((diff % (1000 * 60)) / 1000);
+
+            document.getElementById('cd-days').textContent = String(days).padStart(2, '0');
+            document.getElementById('cd-hours').textContent = String(hours).padStart(2, '0');
+            document.getElementById('cd-mins').textContent = String(mins).padStart(2, '0');
+            document.getElementById('cd-secs').textContent = String(secs).padStart(2, '0');
+        }
+        setInterval(updateCountdown, 1000);
+        updateCountdown();
+
+        // ==========================================
+        // 3. SUBJECT VAULT DATA & INTERACTIVITY
+        // ==========================================
+        const defaultSubjects = [
+            {
+                id: 'science',
+                name: 'Science',
+                icon: 'fa-flask',
+                color: 'text-cyan-400',
+                desc: 'Physics, Chemistry & Biology — Abhay 2027 One-Shots, NCERT Exemplar & MP Board Blueprint Questions.',
+                materials: ['Prashant Kirad Sir Notes PDF', 'Chemical Reactions & Light DPPs', 'MP Board 5-Year PYQ Bank'],
+                chapters: [
+                    { id: 'sci-1', title: 'Chemical Reactions & Equations + Acids, Bases & Salts', done: true },
+                    { id: 'sci-2', title: 'Metals & Non-Metals + Carbon & its Compounds', done: true },
+                    { id: 'sci-3', title: 'Life Processes, Control & Coordination, Reproduction', done: false },
+                    { id: 'sci-4', title: 'Light: Reflection & Refraction + Human Eye', done: false },
+                    { id: 'sci-5', title: 'Electricity & Magnetic Effects of Electric Current', done: false }
+                ]
+            },
+            {
+                id: 'maths',
+                name: 'Mathematics',
+                icon: 'fa-square-root-variable',
+                color: 'text-blue-400',
+                desc: 'NCERT Solutions, Shobhit Nirwan Sir Formula Sheets, Trigonometry & Standard/Basic Practice Sets.',
+                materials: ['Master Formula Book PDF', 'Trigonometry & Triangles Top 50 Qs', 'MP Board Model Paper Solutions'],
+                chapters: [
+                    { id: 'mat-1', title: 'Real Numbers, Polynomials & Linear Equations', done: true },
+                    { id: 'mat-2', title: 'Quadratic Equations & Arithmetic Progressions', done: true },
+                    { id: 'mat-3', title: 'Triangles & Coordinate Geometry', done: false },
+                    { id: 'mat-4', title: 'Introduction to Trigonometry & Applications', done: false },
+                    { id: 'mat-5', title: 'Circles, Surface Areas & Volumes, Statistics & Probability', done: false }
+                ]
+            },
+            {
+                id: 'sst',
+                name: 'Social Science',
+                icon: 'fa-earth-asia',
+                color: 'text-amber-400',
+                desc: 'History, Geography, Civics & Economics — Digraj Sir Mindmaps, Map Work & MP Board 4-Mark Answers.',
+                materials: ['Digraj Sir Rapid Revision Slides', 'Complete India Map Work PDF', 'Nationalism in India Key Dates'],
+                chapters: [
+                    { id: 'sst-1', title: 'History: Rise of Nationalism in Europe & India', done: true },
+                    { id: 'sst-2', title: 'Geography: Resources, Agriculture & Manufacturing Industries', done: false },
+                    { id: 'sst-3', title: 'Civics: Power Sharing, Federalism & Political Parties', done: true },
+                    { id: 'sst-4', title: 'Economics: Development, Sectors & Money and Credit', done: false }
+                ]
+            },
+            {
+                id: 'english',
+                name: 'English',
+                icon: 'fa-book-open',
+                color: 'text-purple-400',
+                desc: 'First Flight, Footprints Without Feet, Grammar Rules, Formal Letters & Unseen Passage Tricks.',
+                materials: ['Poetic Devices & Character Sketches', 'Grammar Tense & Modals Cheat Sheet', 'Letter & Analytical Paragraph Formats'],
+                chapters: [
+                    { id: 'eng-1', title: 'First Flight Prose & Poetry Complete Summaries', done: true },
+                    { id: 'eng-2', title: 'Footprints Without Feet Important Long Questions', done: false },
+                    { id: 'eng-3', title: 'Integrated Grammar & Letter Writing Practice', done: false }
+                ]
+            },
+            {
+                id: 'hindi',
+                name: 'Hindi / Sanskrit',
+                icon: 'fa-language',
+                color: 'text-emerald-400',
+                desc: 'MP Board Kshitij, Kritika, Vyakaran (व्याकरण), Nibandh (निबंध) & Sanskrit Shlok/Grammar.',
+                materials: ['MP Board Hindi Vyakaran Notes', 'Kavi & Lekhak Parichay (कवि परिचय)', 'Important Nibandh & Patra PDF'],
+                chapters: [
+                    { id: 'hin-1', title: 'Kshitij Kavya Khand & Gadya Khand Q&A', done: true },
+                    { id: 'hin-2', title: 'Kritika Chapters & Kavi/Lekhak Parichay', done: false },
+                    { id: 'hin-3', title: 'Ras, Chhand, Alankar, Sandhi & Samas Vyakaran', done: false }
+                ]
+            }
+        ];
+
+        let subjectsData = JSON.parse(localStorage.getItem('abhay2027_subjects')) || defaultSubjects;
+        let activeSubjectId = subjectsData[0].id;
+
+        function saveSubjects() {
+            localStorage.setItem('abhay2027_subjects', JSON.stringify(subjectsData));
+            renderSubjectVault();
+        }
+
+        function toggleChapter(subjectId, chapterId) {
+            const subj = subjectsData.find(s => s.id === subjectId);
+            if (!subj) return;
+            const chap = subj.chapters.find(c => c.id === chapterId);
+            if (chap) {
+                chap.done = !chap.done;
+                saveSubjects();
+            }
+        }
+
+        function renderSubjectVault() {
+            const tabsContainer = document.getElementById('subject-tabs');
+            tabsContainer.innerHTML = '';
+
+            let totalChapters = 0;
+            let completedChapters = 0;
+
+            subjectsData.forEach(subj => {
+                totalChapters += subj.chapters.length;
+                completedChapters += subj.chapters.filter(c => c.done).length;
+
+                const isActive = subj.id === activeSubjectId;
+                const btn = document.createElement('button');
+                btn.className = `px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold flex items-center gap-2 transition-all ${
+                    isActive
+                        ? 'bg-gradient-to-r from-blue-600 to-indigo-600 text-white shadow-lg shadow-blue-600/30'
+                        : 'bg-white/5 hover:bg-white/10 text-slate-300 border border-white/10'
+                }`;
+                btn.innerHTML = `<i class="fa-solid ${subj.icon} ${isActive ? 'text-white' : subj.color}"></i><span>${subj.name}</span>`;
+                btn.onclick = () => {
+                    activeSubjectId = subj.id;
+                    renderSubjectVault();
+                };
+                tabsContainer.appendChild(btn);
+            });
+
+            // Update overall progress bar
+            const percent = totalChapters === 0 ? 0 : Math.round((completedChapters / totalChapters) * 100);
+            document.getElementById('overall-progress-text').textContent = `${percent}% (${completedChapters}/${totalChapters})`;
+            document.getElementById('overall-progress-bar').style.width = `${percent}%`;
+
+            // Render active subject panel
+            const activeSubj = subjectsData.find(s => s.id === activeSubjectId);
+            const subjDoneCount = activeSubj.chapters.filter(c => c.done).length;
+
+            document.getElementById('active-subject-title').innerHTML = `
+                <i class="fa-solid ${activeSubj.icon} ${activeSubj.color}"></i>
+                <span>${activeSubj.name} — Abhay 2027 Tracker</span>
+            `;
+            document.getElementById('active-subject-badge').textContent = `${subjDoneCount}/${activeSubj.chapters.length} Completed`;
+            document.getElementById('active-subject-desc').textContent = activeSubj.desc;
+
+            const checklistEl = document.getElementById('chapter-checklist');
+            checklistEl.innerHTML = '';
+            activeSubj.chapters.forEach(chap => {
+                const row = document.createElement('label');
+                row.className = `flex items-center justify-between gap-3 p-3.5 rounded-xl border cursor-pointer transition-all ${
+                    chap.done
+                        ? 'bg-emerald-500/10 border-emerald-500/30 text-slate-300'
+                        : 'bg-white/[0.03] hover:bg-white/[0.06] border-white/10 text-white'
+                }`;
+                row.innerHTML = `
+                    <div class="flex items-center gap-3">
+                        <input type="checkbox" ${chap.done ? 'checked' : ''}
+                               onchange="toggleChapter('${activeSubj.id}', '${chap.id}')"
+                               class="w-4 h-4 rounded accent-blue-500 cursor-pointer">
+                        <span class="text-xs sm:text-sm font-medium ${chap.done ? 'line-through text-slate-400' : ''}">
+                            ${chap.title}
+                        </span>
+                    </div>
+                    <span class="text-[10px] font-mono px-2 py-0.5 rounded ${chap.done ? 'bg-emerald-500/20 text-emerald-300' : 'bg-white/5 text-slate-400'}">
+                        ${chap.done ? 'DONE' : 'PENDING'}
+                    </span>
+                `;
+                checklistEl.appendChild(row);
+            });
+
+            // Materials list
+            const matList = document.getElementById('vault-materials-list');
+            matList.innerHTML = '';
+            activeSubj.materials.forEach(mat => {
+                const item = document.createElement('div');
+                item.className = 'flex items-center gap-2.5 text-xs text-slate-200 bg-vault-950/60 border border-white/10 px-3 py-2.5 rounded-xl';
+                item.innerHTML = `<i class="fa-solid fa-file-pdf text-rose-400"></i><span>${mat}</span>`;
+                matList.appendChild(item);
+            });
+        }
+
+        // ==========================================
+        // 4. SQUAD PLANNER, GOALS, STREAK & REMINDERS
+        // ==========================================
+        const defaultGoals = [
+            { id: 1, text: 'Watch Abhay 2027 Science Lecture & upload notes to Telegram', member: 'Aditya', done: true },
+            { id: 2, text: 'Solve 25 NCERT Trigonometry & Quadratic Equations questions', member: 'Vivek', done: false },
+            { id: 3, text: 'Compile MP Board 2022–2026 Maths PYQ PDF for the vault', member: 'Devraj Gupta', done: false },
+            { id: 4, text: 'Revise Digraj Sir SST Nationalism in India mindmap', member: 'Pransu', done: true }
+        ];
+
+        const defaultReminders = [
+            { id: 101, text: 'MP Board Class 10 Final Exam starts March 1, 2027 — Target 95%+!' },
+            { id: 102, text: 'Upload every Sunday test paper & answer key to @abhay2027vault.' },
+            { id: 103, text: 'Keep group strictly private: Aditya, Vivek, Devraj Gupta & Pransu only.' }
+        ];
+
+        let squadGoals = JSON.parse(localStorage.getItem('abhay2027_goals')) || defaultGoals;
+        let squadReminders = JSON.parse(localStorage.getItem('abhay2027_reminders')) || defaultReminders;
+        let squadStreak = parseInt(localStorage.getItem('abhay2027_streak')) || 14;
+
+        function renderGoals() {
+            document.getElementById('streak-count').textContent = squadStreak;
+            const list = document.getElementById('goals-list');
+            list.innerHTML = '';
+
+            squadGoals.forEach(goal => {
+                const div = document.createElement('div');
+                div.className = `flex items-center justify-between gap-3 p-3.5 rounded-xl border transition-all ${
+                    goal.done
+                        ? 'bg-white/[0.02] border-white/5 opacity-70'
+                        : 'bg-vault-900/90 border-white/10'
+                }`;
+                div.innerHTML = `
+                    <label class="flex items-center gap-3 cursor-pointer flex-1">
+                        <input type="checkbox" ${goal.done ? 'checked' : ''} onchange="toggleGoal(${goal.id})"
+                               class="w-4 h-4 rounded accent-emerald-500 cursor-pointer">
+                        <div>
+                            <div class="text-xs sm:text-sm font-medium ${goal.done ? 'line-through text-slate-500' : 'text-slate-100'}">
+                                ${escapeHTML(goal.text)}
+                            </div>
+                            <span class="inline-block mt-1 text-[10px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-300">
+                                ${escapeHTML(goal.member)}
+                            </span>
+                        </div>
+                    </label>
+                    <button onclick="deleteGoal(${goal.id})" class="text-slate-500 hover:text-rose-400 p-1.5 transition-colors" title="Delete">
+                        <i class="fa-solid fa-trash-can text-xs"></i>
+                    </button>
+                `;
+                list.appendChild(div);
+            });
+        }
+
+        function addGoal(e) {
+            e.preventDefault();
+            const input = document.getElementById('new-goal-input');
+            const member = document.getElementById('goal-member-select').value;
+            if (!input.value.trim()) return;
+
+            squadGoals.unshift({
+                id: Date.now(),
+                text: input.value.trim(),
+                member: member,
+                done: false
+            });
+            input.value = '';
+            localStorage.setItem('abhay2027_goals', JSON.stringify(squadGoals));
+            renderGoals();
+            showToast('New study goal added for ' + member + '!');
+        }
+
+        function toggleGoal(id) {
+            const g = squadGoals.find(item => item.id === id);
+            if (g) {
+                g.done = !g.done;
+                localStorage.setItem('abhay2027_goals', JSON.stringify(squadGoals));
+                renderGoals();
+            }
+        }
+
+        function deleteGoal(id) {
+            squadGoals = squadGoals.filter(item => item.id !== id);
+            localStorage.setItem('abhay2027_goals', JSON.stringify(squadGoals));
+            renderGoals();
+        }
+
+        function incrementStreak() {
+            squadStreak += 1;
+            localStorage.setItem('abhay2027_streak', squadStreak);
+            renderGoals();
+            showToast(`Squad streak boosted to ${squadStreak} days!`);
+        }
+
+        function renderReminders() {
+            const list = document.getElementById('reminders-list');
+            list.innerHTML = '';
+
+            squadReminders.forEach(rem => {
+                const div = document.createElement('div');
+                div.className = 'flex items-start justify-between gap-3 p-3.5 rounded-xl bg-purple-500/10 border border-purple-500/20 text-xs sm:text-sm text-slate-200';
+                div.innerHTML = `
+                    <div class="flex items-start gap-2.5">
+                        <i class="fa-solid fa-thumbtack text-purple-400 mt-1 text-xs"></i>
+                        <span>${escapeHTML(rem.text)}</span>
+                    </div>
+                    <button onclick="deleteReminder(${rem.id})" class="text-slate-400 hover:text-rose-400 p-1 transition-colors">
+                        <i class="fa-solid fa-xmark"></i>
+                    </button>
+                `;
+                list.appendChild(div);
+            });
+        }
+
+        function addReminder(e) {
+            e.preventDefault();
+            const input = document.getElementById('new-reminder-input');
+            if (!input.value.trim()) return;
+
+            squadReminders.unshift({
+                id: Date.now(),
+                text: input.value.trim()
+            });
+            input.value = '';
+            localStorage.setItem('abhay2027_reminders', JSON.stringify(squadReminders));
+            renderReminders();
+            showToast('Reminder pinned to squad board!');
+        }
+
+        function deleteReminder(id) {
+            squadReminders = squadReminders.filter(r => r.id !== id);
+            localStorage.setItem('abhay2027_reminders', JSON.stringify(squadReminders));
+            renderReminders();
+        }
+
+        function resetDemoData() {
+            localStorage.removeItem('abhay2027_subjects');
+            localStorage.removeItem('abhay2027_goals');
+            localStorage.removeItem('abhay2027_reminders');
+            localStorage.removeItem('abhay2027_streak');
+            subjectsData = JSON.parse(JSON.stringify(defaultSubjects));
+            squadGoals = JSON.parse(JSON.stringify(defaultGoals));
+            squadReminders = JSON.parse(JSON.stringify(defaultReminders));
+            squadStreak = 14;
+            renderSubjectVault();
+            renderGoals();
+            renderReminders();
+            showToast('Vault tracker reset to defaults!');
+        }
+
+        function escapeHTML(str) {
+            return str.replace(/[&<>'"]/g, tag => ({
+                '&': '&amp;',
+                '<': '&lt;',
+                '>': '&gt;',
+                "'": '&#39;',
+                '"': '&quot;'
+            }[tag]));
+        }
+
+        // Initialize on load
+        window.addEventListener('DOMContentLoaded', () => {
+            renderSubjectVault();
+            renderGoals();
+            renderReminders();
+        });
+    </script>
+</body>
+</html>
